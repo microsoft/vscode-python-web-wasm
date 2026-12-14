@@ -55,7 +55,7 @@
 		"localtunnel": "^2.0.2",
 		"shelljs": "^0.10.0",
 		"rimraf": "^6.1.3",
-		"@vscode/vsce": "^3.9.1"
+		"@vscode/vsce": "^4.1.1"
 	},
 	"scripts": {
 		"vscode:prepublish": "npm run all",
